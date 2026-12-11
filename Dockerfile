@@ -1,4 +1,4 @@
-FROM ghcr.io/basicmachines-co/basic-memory:1.0.0@sha256:cad49f5433bcd8592fea547907a2b967435b3fa60d0f81ebc4d558e2b5cb55a8
+FROM ghcr.io/basicmachines-co/basic-memory:1.1.0@sha256:b443bf253ee68208dbd32ad0bff2878dea4827d564010c5cc4dd167a4c98e528
 
 LABEL org.opencontainers.image.title="personal-knowledge" \
       org.opencontainers.image.description="Basic Memory MCP server bundled with personal-knowledge backup, verify, and restore scripts" \
